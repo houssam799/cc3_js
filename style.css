@@ -1,0 +1,295 @@
+body {
+    font-family: cursive;
+    background-color: #1E104E;
+    transition: background-color 0.3s ease;
+}
+body.Lightmode {
+    background-color: white !important;
+    color: #1E104E;
+}
+
+body.Lightmode h1, 
+body.Lightmode h3, 
+body.Lightmode p:not(.list p) {
+    color: #1E104E;
+}
+
+body.Lightmode .list {
+    background-color: #093C5D; 
+    color: white; 
+}
+
+body.Lightmode .list a {
+    color: white;
+}
+
+.bar {
+    width: 25px;
+    height: 5px;
+    background-color: #5DF8D8;
+    margin: 5px 0;
+    position: relative;
+    z-index: 10;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    ;
+}
+
+p {
+    font-size: 20px;
+}
+
+ul li {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.list {
+    display: none;
+    background-color: #093C5D;
+    box-shadow: 1px 1px 10px 10px #3B7597;
+    width: 300px;
+    height: 93vh;
+    color: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding-top: 50px;
+}
+
+.all:hover .list {
+    display: block;
+}
+
+.all {
+    width: fit-content;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    width: 70px;
+    background: #5DF8D8;
+    color: darkblue;
+    font-weight: 700;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+h1 {
+    text-align: center;
+    color: #5DF8D8;
+    font-size: 55px;
+    text-shadow: 1px 1px 10px #5DF8D8,
+        1px 1px 20px #5DF8D8,
+        1px 1px 40px #5DF8D8,
+        1px 1px 80px #5DF8D8;
+
+}
+
+p {
+    color: white;
+}
+
+span {
+    font-weight: 700;
+}
+
+h3 {
+    color: #5DF8D8;
+    font-size: 55px;
+    text-shadow: 1px 1px 10px #3B7597,
+        1px 1px 20px #3B7597,
+        1px 1px 40px #3B7597,
+        1px 1px 80px #3B7597;
+}
+
+.info {
+    border: 1px solid #5DF8D8;
+    padding: 40px;
+    box-shadow: 1px 1px 15px 7px #5DF8D8;
+}
+
+.n {
+    text-align: center;
+    margin-top: 100px;
+    color: #85C79A;
+    font-size: 26px;
+    font-weight: 700;
+    border-bottom: 1px solid #85C79A;
+}
+
+.games {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40vh;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 100px;
+}
+
+.game {
+    border: 1px solid #5DF8D8;
+    padding: 10px;
+    transition: 0.7s;
+    margin-bottom: 20px;
+}
+
+.game:hover {
+    transform: translateY(-5px);
+    box-shadow: 1px 1px 15px 7px #5DF8D8;
+}
+
+img {
+    height: 100px;
+    width: 200px;
+}
+
+#description {
+    color: grey;
+    font-size: 16px;
+}
+
+h4 {
+    color: #85C79A;
+}
+
+#play {
+    width: 100%;
+    transition: 0.7s;
+}
+
+#play:hover {
+    transform: translateY(-5px);
+}
+
+.ecran {
+    height: 60vh;
+    width: 80%;
+    background-color: black;
+    display: none;
+    margin: 50px;
+}
+.gameecran{
+    display: flex;
+    justify-content: center;
+}
+#res{
+    color: white;
+    text-align: center;
+    font-size: 26px;
+    margin: 100px;
+}
+.num-containers {
+    background-color: gray;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 80px;
+}
+#back1{
+    margin: 10px;
+    margin-top: 50px;
+}
+.game1btn {
+    border: none;
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+input {
+    padding: 7px;
+    outline: none;
+}
+
+label {
+    font-size: 24px;
+}
+#restart{
+    margin: 10px;
+    margin-top: 50px;
+    display: none;
+}
+.btn-game1{
+    display: flex;
+}
+
+
+
+#score {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #5DF8D8;
+    font-weight: bold;
+}
+
+#startBtn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100px;
+    z-index: 20;
+}
+
+#cactus {
+    display: none; 
+}
+
+.cactus-move {
+    display: block !important;
+    animation: move 1s infinite linear;
+}
+.dino-game {
+    width: 500px;
+    height: 200px;
+    border-bottom: 2px solid #5DF8D8;
+    margin: 50px auto;
+    position: relative;
+    overflow: hidden;
+    background-color: #1E104E;
+}
+
+#dino {
+    width: 50px;
+    height: 50px;
+    background-color: #5DF8D8;
+    position: absolute;
+    bottom: 0;
+}
+
+#cactus {
+    width: 20px;
+    height: 40px;
+    background-color: #E03F4F;
+    position: absolute;
+    bottom: 0;
+    right: -20px;
+    animation: move 1s infinite linear;
+}
+
+.animate-jump {
+    animation: jump 0.5s linear;
+}
+
+@keyframes move {
+    0% { right: -20px; }
+    100% { right: 500px; }
+}
+
+@keyframes jump {
+    0% { bottom: 0; }
+    30% { bottom: 100px; }
+    70% { bottom: 100px; }
+    100% { bottom: 0; }
+}

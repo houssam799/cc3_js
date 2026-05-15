@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 50vh;
+            flex-direction: column;
+            background-color: rgb(158, 158, 158);
+        }
+        .oo{
+            background-color: gray;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        button{
+            border: none;
+            width: 100%;
+            background-color: black;
+            color: white;
+            padding: 10px;
+        }
+        input{
+            padding: 7px;
+            outline: none;
+        }
+        label{
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="oo">
+        <label>pick a number :</label><br><br>
+        <input type="number" id="unum"><br><br>
+        <button onclick="check()"><b>check</b></button>
+    </div>
+    <h1 id="res"></h1>
+    <script>
+        let randomNumber = Math.floor(Math.random() * 100) + 1;
+        function check() {
+            let usernum = document.getElementById("unum").value;
+
+            if (usernum == randomNumber) {
+                document.getElementById("res").innerText = "you won"
+                document.body.style.backgroundColor = "green";
+            }
+            else if (usernum > randomNumber) {
+                document.getElementById("res").innerText = "lower"
+                document.body.style.backgroundColor = "red";
+            }
+            else {
+                document.getElementById("res").innerText = "heigher"
+                document.body.style.backgroundColor = "yellow";
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+    <div class="akhir">
+        <div class="all">
+            <div class="menu-bars">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <div class="list">
+                <ul>
+                    <li>
+                        <p><a href="./index.html"><i class="fa fa-home"></i>accuiel</a></p>
+                    </li>
+                    <li>
+                        <p><a href="./best scores.html"><i class="material-icons">exposure_plus_2</i>best scores</a></p>
+                    </li>
+                    <li>
+                        <p><a href="./about.html"><i class="material-icons">build</i>about</a></p>
+                    </li>
+                    <li>
+                        <p><a href="./names.html"><i class="material-icons">account_circle</i>names</a></p>
+                    </li>
+                </ul>
+                <hr>
+                <p><i class="material-icons">color_lens</i> Mode</p>
+                <button class="darkmode"><i class="material-icons">brightness_2</i>Dark</button>
+                <button class="Lightmode"><i class="material-icons">brightness_1</i>Light</button>
+            </div>
+        </div>
+        <h1>Game Zone</h1>
+    </div>
+    <div class="games" id="games">
+        <div class="game">
+            <img src="https://miro.medium.com/0*bWwTon6cdPRIAN_E" alt="game 1">
+            <h4>Guess The Hidden Number</h4>
+            <p id="description">"Predict the correct <br>number with minimal tries. <br> Smart hints will lead the way!"
+            </p>
+            <button id="play1">Play</button>
+        </div>
+
+
+        <div class="game">
+            <img src="https://cdn.pixabay.com/photo/2021/05/22/10/21/dinosaur-6273164_640.png" alt="game 2">
+            <h4>Dino Game</h4>
+            <p id="description">"An endless pixel runner where <br> a brave T-Rex dodges desert <br> obstacles in a high-speed <br> race for survival."</p>
+            <button id="play2">Play</button>
+        </div>
+
+
+
+
+
+
+    <div class="ecran" id="game1">
+        <div class="gameecran">
+            <div class="num-containers">
+                <label>pick a number :</label><br><br>
+                <h5>(num under 20)<br><br>if you press and background <br>dosen't change pick <br>another number</h5>
+                <input type="number" id="unum"><br><br>
+                <button onclick="check()" class="game1btn"><b>check</b></button>
+            </div>
+            <h5 id="res"></h5>
+        </div>
+        <div class="btn-game1">
+            <button id="restart">restart</button>
+            <button id="back1">Back</button>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+    <div class="ecran" id="game2">
+        <div class="gameecran">
+            <div class="dino-game" id="dinoGame">
+                <div id="score">Score: 0</div>
+                <div id="dino"></div>
+                <div id="cactus"></div>
+                <p id="howpaly">press space to jump</p>
+                <button id="startBtn" onclick="startGame()">Start Game</button>
+            </div>
+        </div>
+        <div class="btn-game1">
+            <button id="back2">Back</button>
+        </div>
+    </div>
+
+
+
+
+
+    
+    <script src="./index.js"></script>
+
+</body>
+
+</html>
